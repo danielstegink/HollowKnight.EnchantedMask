@@ -1,6 +1,5 @@
 ﻿using DanielSteginkUtils.Helpers.Attributes;
 using DanielSteginkUtils.Utilities;
-using EnchantedMask.Settings;
 using System;
 
 namespace EnchantedMask.Glyphs

@@ -16,7 +16,7 @@ namespace EnchantedMask
 {
     public class EnchantedMask : Mod, ILocalSettings<SaveSettings>
     {
-        public override string GetVersion() => "1.5.1.0";
+        public override string GetVersion() => "1.5.2.0";
 
         #region Settings
         public void OnLoadLocal(SaveSettings s)

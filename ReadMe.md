@@ -42,6 +42,10 @@ Thank you Hadanelith, BenjaLP211 and Dwarfwoot for
 testing and feedback.
 
 ## Patch Notes
+1.5.2.0
+- Modified clues slightly
+- Added spoilers for clues
+
 1.5.1.0
 - Fixed damage stacking bug for Teacher glyph
 - Improved Protection glyph background efficiency

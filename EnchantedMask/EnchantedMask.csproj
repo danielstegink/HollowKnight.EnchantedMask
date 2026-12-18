@@ -67,16 +67,16 @@
       <HintPath>$(HollowKnightRefs)/Assembly-CSharp-firstpass.dll</HintPath>
     </Reference>
     <Reference Include="DanielSteginkUtils">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\DanielSteginkUtils\DanielSteginkUtils.dll</HintPath>
+      <HintPath>$(HollowKnightRefs)\Mods\DanielSteginkUtils\DanielSteginkUtils.dll</HintPath>
     </Reference>
     <Reference Include="DebugMod">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\DebugMod\DebugMod.dll</HintPath>
+      <HintPath>$(HollowKnightRefs)\Mods\DebugMod\DebugMod.dll</HintPath>
     </Reference>
     <Reference Include="GalaxyCSharp">
       <HintPath>$(HollowKnightRefs)/GalaxyCSharp.dll</HintPath>
     </Reference>
     <Reference Include="ItemChanger">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\ItemChanger\ItemChanger.dll</HintPath>
+      <HintPath>$(HollowKnightRefs)\Mods\ItemChanger\ItemChanger.dll</HintPath>
     </Reference>
     <Reference Include="MMHOOK_Assembly-CSharp">
       <HintPath>$(HollowKnightRefs)/MMHOOK_Assembly-CSharp.dll</HintPath>
@@ -106,10 +106,10 @@
       <HintPath>$(HollowKnightRefs)/PlayMaker.dll</HintPath>
     </Reference>
     <Reference Include="Satchel">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\Satchel\Satchel.dll</HintPath>
+      <HintPath>$(HollowKnightRefs)\Mods\Satchel\Satchel.dll</HintPath>
     </Reference>
     <Reference Include="SFCore">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\SFCore\SFCore.dll</HintPath>
+      <HintPath>$(HollowKnightRefs)\Mods\SFCore\SFCore.dll</HintPath>
     </Reference>
     <Reference Include="System.ComponentModel.Composition">
       <HintPath>$(HollowKnightRefs)/System.ComponentModel.Composition.dll</HintPath>
@@ -350,5 +350,6 @@
     <None Include="..\.gitignore" Link=".gitignore" />
     <None Include="..\ReadMe.md" Link="ReadMe.md" />
     <None Include="..\SPOILERS.md" Link="SPOILERS.md" />
+    <None Include="..\SPOILERS_CLUES.md" Link="SPOILERS_CLUES.md" />
   </ItemGroup>
 </Project>

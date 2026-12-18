@@ -21,7 +21,7 @@ namespace EnchantedMask.Glyphs
         {
             if (PlayerData.instance.zoteDead)
             {
-                return "A self-proclaimed Knight has fallen to a superior foe.";
+                return "A self-proclaimed Knight has fallen to a superior foe. My power has been lost to you.";
             }
             else if (!PlayerData.instance.zoteRescuedBuzzer)
             {
